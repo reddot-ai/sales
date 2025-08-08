@@ -1,0 +1,234 @@
+body {
+  margin: 0;
+  background-color: rgba(114, 97, 75, 0.26);
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #dfdfdf;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.first-title {
+  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: row; /* FIXED: display icon and text in one row */
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 50px;
+  margin: 0;
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+  white-space: nowrap !important;
+  gap: 10px;
+  height: 100px;
+  width: 100%;
+}
+
+
+.first-title i {
+  font-size: 40px;
+  line-height: 1;
+}
+
+.first-images,
+.second-images {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 150px;
+  margin-top: 20px;
+  width: 500px;
+}
+
+.car {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-decoration: none;
+  color: inherit;
+}
+
+.car img {
+  width: 500px;
+  height: auto;
+  border-radius: 8px;
+  margin: 0;
+  transition: transform 0.3s ease;
+}
+
+.car img:hover {
+  transform: scale(1.05); /* slightly larger on hover */
+  z-index: 10;
+}
+
+.car p {
+  margin-top: 8px;
+  font-size: 20px;
+  color: #000000;
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.label {
+  font-size: 16px;
+  color: #000000;
+  background-color: #f0f0f0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  width: 483px;
+  height: 200px;
+  transition: transform 0.3s ease;
+}
+
+.label:hover {
+  transform: scale(1.01);
+  z-index: 10;
+}
+
+.label ul {
+  margin: 8px 0;
+  padding-left: 16px;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.label p {
+  margin: 50px 0 0 0;
+  font-weight: bold;
+  font-size: 25px;
+  color: #000000;
+}
+
+.search-bar-container {
+  width: 100%;
+  background-color: #e0e0e0;
+  padding: 20px 60px; /* FIXED */
+  margin: 0;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  height: 50px;
+  margin: 0 auto; /* FIXED */
+}
+
+.search-bar input {
+  padding: 10px 90px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 250px;
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.search-bar button {
+  padding: 8px 50px;
+  border-radius: 16px;
+  background-color: #eee9e9;
+  color: rgb(0, 0, 0);
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.search-bar button:hover {
+  background-color: #555;
+}
+
+.search-bar button i {
+  font-size: 30px;
+}
+
+.second-button {
+  padding: 10px 30px;
+  border-radius: 7px !important;
+  background-color: #6bbbe0 !important;
+  border: none;
+  cursor: pointer;
+  margin-left: 980px !important;
+  font-size: 20px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.second-button:hover {
+  background-color: #555 !important;
+}
+
+.second-button i {
+  font-size: 20px !important;
+  margin-right: 10px;
+}
+
+/* Optional: Prevent underline in spans if used inside links */
+span {
+  text-decoration: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+.navbar {
+  display: flex ;
+  gap: 20px;
+  align-items: center ;
+  justify-content: center ;
+}
+.navbar button{
+  border-radius: 5px;
+  font-size: 20px;
+  border:none;
+  cursor: pointer;
+  background-color: #000000;
+  color: #ffffff;
+  padding: 10px 30px;
+   transition: background-color 0.3s ease;
+   font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+
+}
+.navbar button:hover {
+  background-color: #555;
+  color: white,
+  }
+  .main-page img{
+    font-size: 10px;
+    width: 100px;
+    position: absolute;
+    top: 10px;
+    left: 50px;
+  }
+  
